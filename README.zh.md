@@ -28,7 +28,7 @@
 
 应用会打开浏览器窗口，登录（或注册）并同意连接即可，无需填写 API Key。所用应用需支持远程 MCP 服务器的 OAuth 登录。
 
-改写使用你 Academic Humanizer 账号中的点数：每 500 个字符 1 点，注册即送 10 点。如需断开，请在 Academic Humanizer 的 Settings → Connected AI apps 中点击 Disconnect。
+改写使用你 Academic Humanizer 账号中的点数：每 3,000 个字符 1 点，注册即送 10 点。如需断开，请在 Academic Humanizer 的 Settings → Connected AI apps 中点击 Disconnect。
 
 ## 试一试
 

@@ -41,7 +41,7 @@ there is no API key to paste. Some apps write the type as `http` or `streamable-
 | Gemini CLI, Antigravity | [academic-humanizer-gemini](https://github.com/CODECRAIN-LLC/academic-humanizer-gemini) |
 | DeepSeek Harness | [dsh-academic-humanizer](https://github.com/CODECRAIN-LLC/dsh-academic-humanizer) |
 
-Runs use the credits of your Academic Humanizer account: 1 credit per 500 characters, and 10 credits when you sign up.
+Runs use the credits of your Academic Humanizer account: 1 credit per 3,000 characters, and 10 credits when you sign up.
 To end access, open Academic Humanizer → Settings → Connected AI apps → Disconnect.
 
 ## Try it
